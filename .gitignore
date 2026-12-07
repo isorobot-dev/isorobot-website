@@ -2,5 +2,5 @@
 build/cache/
 # local tool settings
 .claude/
-# 202 MB: over GitHub's 100 MB file limit, needs compressing first
-assets/videos/home.mp4
+# the uncompressed 202 MB original of home.mp4 (over GitHub's 100 MB file limit)
+assets/videos/home-original.mp4
