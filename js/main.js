@@ -34,21 +34,20 @@
 
   /* ---------- Clients marquee (home + about) ---------- */
   var NAMES = {
-    33: 'Ministry of Finance, State of Qatar', 34: 'Dubai Culture', 35: 'Department of Energy, Abu Dhabi',
-    36: 'Ministry of Communications and Information Technology, State of Qatar', 37: 'State Properties General Authority',
-    38: 'Saudi Energy', 39: 'Neo Space Group', 40: 'Dubai Knowledge', 41: 'EQUATE'
+    34: 'Dubai Culture', 35: 'Department of Energy, Abu Dhabi',
+    36: 'Ministry of Communications and Information Technology, State of Qatar',
+    38: 'Saudi Energy', 39: 'Neo Space Group', 40: 'Dubai Knowledge'
   };
-  var CLIENTS = [2, 36, 38, 34, 25, 17, 19, 35, 39, 23, 28, 40, 1, 3, 4, 5, 6, 7, 8, 9,
-    10, 11, 12, 13, 14, 15, 16, 18, 20, 21, 22, 41, 26, 27, 29, 30, 31, 32, 33, 37];
+  // a short list on purpose: only the top clients are shown publicly
+  var CLIENTS = [2, 36, 38, 34, 25, 17, 19, 35, 39, 23, 28, 40];
   var tile = function (n) {
     return '<div class="logo-tile"><img src="' + ROOT + 'assets/images/clients/c' + n + '.png" alt="' +
       (NAMES[n] || 'isorobot client') + '" loading="lazy"></div>';
   };
   if ($('#marquee1')) {
-    var half = Math.ceil(CLIENTS.length / 2);
     var row = function (list) { var h = list.map(tile).join(''); return h + h; }; // doubled for a seamless loop
-    $('#marquee1').innerHTML = row(CLIENTS.slice(0, half));
-    $('#marquee2').innerHTML = row(CLIENTS.slice(half));
+    $('#marquee1').innerHTML = row(CLIENTS);
+    var m2 = $('#marquee2'); if (m2) m2.parentNode.remove();   // one row is enough for the short list
   }
   var cGrid = $('#clientsGrid'), cToggle = $('#clientsToggle'), cModal = $('#clientsModal');
   function closeClients() {

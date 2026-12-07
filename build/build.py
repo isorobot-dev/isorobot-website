@@ -951,7 +951,6 @@ def build_about():
 <section class="clients">
   <div class="container"><div class="section-head"><p class="eyebrow">Our clients</p><h2>Trusted by top organisations in more than <span class="hl">30 countries</span></h2></div></div>
   <div class="marquee" aria-hidden="true"><div class="marquee-track" id="marquee1"></div></div>
-  <div class="marquee reverse" aria-hidden="true"><div class="marquee-track" id="marquee2"></div></div>
 </section>
 <section class="tint" id="team">
   <div class="container">
@@ -1134,7 +1133,6 @@ def build_contact():
 <section class="clients">
   <div class="container center"><div class="section-head center"><h2>Trusted by top organisations in more than <span class="hl">30 countries</span></h2></div></div>
   <div class="marquee" aria-hidden="true"><div class="marquee-track" id="marquee1"></div></div>
-  <div class="marquee reverse" aria-hidden="true"><div class="marquee-track" id="marquee2"></div></div>
 </section>
 <section class="tint">
   <div class="container">
