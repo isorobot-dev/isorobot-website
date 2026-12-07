@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en" data-root="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dynamic Enterprise Risk Management (ERM) — isorobot</title>
+<meta name="description" content="isorobot turns risk signals from across your organisation into assessed, owned and treated risks. Let AI generate the assessment, or enter the details manually.">
+<script>document.documentElement.className += ' js'</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/styles.css">
+<link rel="stylesheet" href="../css/pages.css">
+</head>
+<body>
+<header class="site-header" id="top">
+  <div class="container header-inner">
+    <a class="brand" href="../index.html" aria-label="isorobot home">
+      <img class="logo logo-light" src="../assets/images/footer-logo.svg" alt="isorobot" width="150" height="35">
+      <img class="logo logo-dark" src="../assets/images/isororbot-logo.svg" alt="" width="150" height="35" aria-hidden="true">
+    </a>
+    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
+    <nav class="nav" id="nav">
+      <a href="../index.html">Home</a>
+      <div class="has-menu">
+        <button class="menu-btn current" aria-expanded="false">Solutions <svg viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1.5l5 5 5-5"/></svg></button>
+        <div class="menu menu-wide"><a href="../solutions/grc.html"><span class="mm-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="5"/><circle cx="8" cy="15" r="5"/><circle cx="16" cy="15" r="5"/></svg></span><span class="mm-txt"><b>GRC</b><small>Governance, Risk and Compliance</small></span></a><a href="../solutions/erm.html"><span class="mm-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l9.5 17h-19z"/><path d="M12 10v4M12 17v.5"/></svg></span><span class="mm-txt"><b>ERM <em class="tag ai">✦ AI</em></b><small>Enterprise Risk Management</small></span></a><a href="../solutions/iam.html"><span class="mm-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V3h6v1M9 13l2 2 4-4"/></svg></span><span class="mm-txt"><b>IAM</b><small>Internal Audit Manager</small></span></a><a href="../solutions/csm.html"><span class="mm-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 4.500-3.200 7.800-8 9-4.800-1.200-8-4.500-8-9V6z"/><rect x="9.500" y="11" width="5" height="4" rx="1"/><path d="M10.500 11V9.500a1.500 1.500 0 0 1 3 0V11"/></svg></span><span class="mm-txt"><b>CSM</b><small>Cyber Security Management</small></span></a><a href="../solutions/qms.html"><span class="mm-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="10" r="6"/><path d="M9.500 10l1.800 1.800 3.200-3.300M8.500 15l-1.500 6 5-2.500 5 2.500-1.500-6"/></svg></span><span class="mm-txt"><b>QMS</b><small>Quality Management System</small></span></a><a href="../solutions/hs-esg.html"><span class="mm-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19c0-8 5-13 14-14 0 9-4 14-12 14M5 19c2-4 5-7 9-9"/></svg></span><span class="mm-txt"><b>HS &amp; ESG</b><small>Health, Safety &amp; Environmental, Social and Governance</small></span></a><a href="../solutions/bcm.html"><span class="mm-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 0 1-14.300 4.900M4 12a8 8 0 0 1 14.300-4.900"/><path d="M18.500 3v4.500H14M5.500 21v-4.500H10"/></svg></span><span class="mm-txt"><b>BCM</b><small>Business Continuity Management</small></span></a><a href="../solutions/dms.html"><span class="mm-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg></span><span class="mm-txt"><b>DMS</b><small>Document Management System</small></span></a><a href="../solutions/baa.html"><span class="mm-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4h8v5a4 4 0 0 1-8 0zM8 6H5a3 3 0 0 0 3 4M16 6h3a3 3 0 0 1-3 4M12 13v4M8.500 20h7M10 17h4"/></svg></span><span class="mm-txt"><b>BAA</b><small>Business Assessments &amp; Awards</small></span></a><a href="../solutions/ems.html"><span class="mm-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><circle cx="12" cy="4" r="1.500"/><circle cx="19" cy="16" r="1.500"/><circle cx="5" cy="16" r="1.500"/><path d="M12 5.500V9M14.600 13.500l3.100 1.800M9.400 13.500l-3.100 1.800"/></svg></span><span class="mm-txt"><b>EMS</b><small>Enterprise Management System</small></span></a><a class="menu-all" href="../solutions.html">View all solutions →</a></div>
+      </div>
+      <div class="has-menu">
+        <button class="menu-btn" aria-expanded="false">Resources <svg viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1.5l5 5 5-5"/></svg></button>
+        <div class="menu"><a href="../webinars.html">Webinars</a><a href="../blog.html">Blog</a><a href="../testimonials.html">Testimonials</a></div>
+      </div>
+      <a href="../about.html">About us</a>
+      <a class="btn btn-primary btn-sm" href="../contact.html">Request a demo</a>
+    </nav>
+  </div>
+</header>
+<main>
+<section class="page-hero sol-hero">
+  <div class="hero-bg" aria-hidden="true"><span class="grid-lines"></span></div>
+  <div class="container page-hero-inner has-side">
+    <div>
+      <p class="crumbs"><a href="../index.html">Home</a> / <a href="../solutions.html">Solutions</a> / <span>ERM</span></p><p class="eyebrow"><span class="dot"></span> Enterprise Risk Management</p>
+      <h1>Dynamic Enterprise Risk Management</h1>
+      <p class="lead">isorobot turns risk signals from across your organisation into assessed, owned and treated risks. Let AI generate the assessment, or enter the details manually.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="../contact.html?solution=erm">Get a quote</a>
+        <button class="btn btn-ghost" data-video="mp4" data-src="../assets/videos/home.mp4" data-title="Meet isorobot">Watch the video</button>
+      </div>
+    </div>
+    <div class="sig-card reveal" aria-hidden="true">
+  <div class="sig-head"><span class="tag ai">✦ Risk Register</span><span>412 Signals extracted across 28 Active Sources</span></div>
+  <div class="sig-tiles">
+    <div><b data-count="14">0</b><small>Emerging Signals</small></div>
+    <div><b data-count="3">0</b><small>Critical Signals</small></div>
+    <div><b data-count="9">0</b><small>Unreviewed Signals</small></div>
+  </div>
+  <ul class="sig-list">
+    <li><span>AWS S3 Bucket Public Read Access Detected</span><span class="tag hi">Critical</span></li>
+    <li><span>Fragmented AI governance - no AI inventory single source</span><span class="tag md">Emerging</span></li>
+    <li><span>Rising interest rates - NIM compression risk</span><span class="tag md">Emerging</span></li>
+    <li><span>Inadequate Vendor Security Assessments</span><span class="tag lo">Unreviewed</span></li>
+  </ul>
+  <p class="ai-line">Emerging risks in AI &amp; Digital Governance grew +145% over 3 quarters.</p>
+</div>
+
+  </div>
+</section>
+
+<section class="erm-perks">
+  <div class="container">
+    <div class="stats reveal"><p class="stats-title">Perks &amp; benefits</p><div class="stat"><b data-count="79" data-unit="%">0</b><span>Improved quality and availability of risk data</span></div><div class="stat"><b data-count="66" data-unit="%">0</b><span>More collaboration of business units with the risk management function</span></div><div class="stat"><b data-count="68" data-unit="%">0</b><span>Enhanced risk information systems and technology infrastructure</span></div><div class="stat"><b data-count="55" data-unit="%">0</b><span>More control in establishing and embedding the risk culture in the business</span></div></div>
+  </div>
+</section>
+<!-- Dynamic Enterprise Risk Management. Shared by the home page and the ERM solution page (inserted by build.py).
+     Labels and sentences come from the "Issue, Controls, Risk Flow" product design; the first three screens are real isorobot screens (assets/screens); the Journey panel is drawn (sample figures) around three small real screens. -->
+<section class="derm dark" id="dynamic-erm">
+  <div class="container">
+    <div class="section-head">
+      <p class="pill ai"><span class="spark"></span> New · AI-powered</p>
+      <h2>Dynamic ERM: from risk signal to signed-off treatment</h2>
+      <p class="sub">Let AI generate your assessment automatically, or enter the assessment details manually.</p>
+    </div>
+    <div class="derm-grid">
+      <div class="steps">
+        <button type="button" class="step is-active"><b>Risk Register</b><span>All identified risk signals derived from analysis.</span></button>
+        <button type="button" class="step"><b>Inherent &amp; Residual</b><span>AI is reviewing the available risk information and preparing your assessment.</span></button>
+        <button type="button" class="step"><b>Response Strategy</b><span>Treat, Tolerate, Transfer or Terminate, with an AI Recommended Plan and the reasoning behind it.</span></button>
+        <button type="button" class="step"><b>Journey</b><span>The Risk Evaluation Journey from Context to Final Residual, on the Risk Owner and Risk Champion dashboards.</span></button>
+      </div>
+      <div class="panels" aria-hidden="true">
+        <div class="panel-bar"><i></i><i></i><i></i><span>isorobot · Enterprise Risk Management</span></div>
+
+        <div class="panel shot is-active"><img src="../assets/screens/risk-dashboard.webp" alt="" width="1920" height="2955" loading="lazy" decoding="async"></div>
+        <div class="panel shot"><img src="../assets/screens/risk-control-assessment.webp" alt="" width="1440" height="1249" loading="lazy" decoding="async"></div>
+        <div class="panel shot"><img src="../assets/screens/risk-response-strategy.webp" alt="" width="1440" height="1109" loading="lazy" decoding="async"></div>
+
+        <div class="panel">
+          <h4>Risk Evaluation Journey</h4>
+          <ol class="journey"><li style="--k:0">Context</li><li style="--k:1">Mapping</li><li style="--k:2">Inherent</li><li style="--k:3">Residual</li><li style="--k:4">Response Strategy</li><li style="--k:5">Final Residual</li></ol>
+          <div class="j-shots"><figure style="--k:0"><img src="../assets/screens/risk-context.webp" alt="" width="1440" height="1109" loading="lazy" decoding="async"><figcaption>Context</figcaption></figure><figure style="--k:1"><img src="../assets/screens/risk-residual-risk.webp" alt="" width="1440" height="1109" loading="lazy" decoding="async"><figcaption>Residual</figcaption></figure><figure style="--k:2"><img src="../assets/screens/risk-response-strategy-1.webp" alt="" width="1440" height="1109" loading="lazy" decoding="async"><figcaption>Response Strategy</figcaption></figure></div>
+          <div class="scores">
+            <div><small>Inherent Risk Rating</small><b>25</b></div>
+            <div><small>Residual Risk Rating</small><b>9</b></div>
+            <div><small>Treatments Signed Off</small><b>4</b></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="actions derm-cta"><a class="btn btn-ghost" href="../contact.html?solution=erm">Get a quote</a></div>
+  </div>
+</section>
+
+<section class="tint" id="risk-flow">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow">How it works</p>
+      <h2>Eight steps from signal to sign-off</h2>
+      <p class="sub">Every risk follows the same path, so each one is assessed the same way and ends with an owner and a decision.</p>
+    </div>
+    <ol class="stage-grid">
+      <li class="stage reveal"><h3>Risk Register</h3><p>All identified risk signals derived from analysis.</p></li>
+      <li class="stage reveal"><h3>Context</h3><p>The business process, function and objectives the risk belongs to.</p></li>
+      <li class="stage reveal"><h3>Mapping</h3><p>Select the controls that should be mapped to this risk.</p></li>
+      <li class="stage ai-step reveal"><h3>Inherent</h3><p>Likelihood and impact before controls, placed on the Inherent Risk Matrix.</p></li>
+      <li class="stage ai-step reveal"><h3>Residual</h3><p>What remains once the mapped controls are rated, with an Overall Control Rating.</p></li>
+      <li class="stage ai-step reveal"><h3>Response Strategy</h3><p>Treat, Tolerate, Transfer or Terminate, with an AI Recommended Plan.</p></li>
+      <li class="stage reveal"><h3>Final Residual</h3><p>The rating that stands after the chosen response.</p></li>
+      <li class="stage reveal"><h3>Journey</h3><p>The whole Risk Evaluation Journey in one view.</p></li>
+    </ol>
+  </div>
+</section>
+<section id="erm-ai">
+  <div class="container">
+    <div class="section-head">
+      <p class="pill ai"><span class="spark"></span> AI intelligence</p>
+      <h2>AI that shows its reasoning</h2>
+      <p class="sub">Every AI assessment comes with a Confidence Score and the reasoning behind it. You can always enter the assessment manually instead.</p>
+    </div>
+    <div class="ai-grid">
+      <article class="ai-card reveal">
+        <div class="ai-top"><span class="ai-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.900 5.100L19 10l-5.100 1.900L12 17l-1.900-5.100L5 10l5.100-1.900z"/><path d="M19 15l.8 2.200L22 18l-2.200.8L19 21l-.8-2.200L16 18l2.200-.8z"/></svg></span><h3>Isorobot Assessment</h3></div>
+        <p>Let AI generate your assessment automatically, or enter the assessment details manually.</p>
+        <div class="ai-demo" aria-hidden="true"><div class="seg"><i></i><span>✦ Isorobot Assessment</span><span>Manual Assessment</span></div></div>
+      </article>
+      <article class="ai-card reveal">
+        <div class="ai-top"><span class="ai-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 16a8 8 0 0 1 16 0"/><path d="M12 16l4-5"/><circle cx="12" cy="16" r="1.300"/></svg></span><h3>Confidence Score</h3></div>
+        <p>Each AI assessment states how confident it is, so reviewers know where to look first.</p>
+        <div class="ai-demo" aria-hidden="true"><div class="meter" style="--w:92%"><span>Confidence Score</span><u></u><span><b data-count="92">0</b>%</span></div></div>
+      </article>
+      <article class="ai-card reveal">
+        <div class="ai-top"><span class="ai-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 21h4M8 14a6 6 0 1 1 8 0c-.7.700-1 1.400-1 2H9c0-.6-.3-1.300-1-2z"/></svg></span><h3>AI Reasoning</h3></div>
+        <p>The evidence behind a rating is written out next to it.</p>
+        <div class="ai-demo" aria-hidden="true"><p class="ai-line"><span data-type data-speed="16" data-delay="500">Reasoning: Automated scan detected unclassified AI pipelines in production without mandatory EU conformity assessments.</span></p></div>
+      </article>
+      <article class="ai-card reveal">
+        <div class="ai-top"><span class="ai-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6h9M5 12h14M5 18h7"/><circle cx="18" cy="6" r="2"/><circle cx="16" cy="18" r="2"/></svg></span><h3>AI Recommended Plan</h3></div>
+        <p>A recommended response for each risk, with a note on what choosing it will do.</p>
+        <div class="ai-demo" aria-hidden="true"><div class="strats"><div class="strat rec">Treat</div><div class="strat">Tolerate</div><div class="strat">Transfer</div><div class="strat">Terminate</div></div></div>
+      </article>
+      <article class="ai-card reveal">
+        <div class="ai-top"><span class="ai-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19a10 10 0 0 1 14 0M8 15.500a6 6 0 0 1 8 0"/><circle cx="12" cy="12" r="1.500"/><path d="M12 4v3"/></svg></span><h3>Emerging Signals</h3></div>
+        <p>New risk signals are extracted from your active sources and flagged as Emerging, Critical or Unreviewed.</p>
+        <div class="ai-demo" aria-hidden="true"><div class="sig-tiles"><div><b data-count="14">0</b><small>Emerging</small></div><div><b data-count="3">0</b><small>Critical</small></div><div><b data-count="9">0</b><small>Unreviewed</small></div></div></div>
+      </article>
+      <article class="ai-card reveal">
+        <div class="ai-top"><span class="ai-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-7l-5 4v-4H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2z"/></svg></span><h3>AI Companion</h3></div>
+        <p>Chat with your AI Companion to clarify information, provide additional details, or update responses before continuing.</p>
+        <div class="ai-demo" aria-hidden="true"><p class="bub me">What are the five issues that need my attention today?</p><p class="bub">Based on live telemetry, your top five priorities are…</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+<section class="dark erm-roles">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow">Ownership</p>
+      <h2>Every risk has an owner and a champion</h2>
+      <p class="sub">Choose how Isorobot should determine who is responsible for managing a risk.</p>
+    </div>
+    <div class="role-grid">
+      <article class="role reveal">
+        <span class="tag">Dashboard</span>
+        <h3>Risk Owner</h3>
+        <p>Sees the risks assigned to them, reviews the assessment and signs off the response strategy.</p>
+        <p class="note"><b>Oversight Notice</b> 3 critical signals in AI Governance have remained unacted for &gt;48 hours.</p>
+      </article>
+      <article class="role reveal">
+        <span class="tag">Workbench</span>
+        <h3>Risk Champion</h3>
+        <p>Works through the new signals for their unit: review, assess, or dismiss.</p>
+        <p class="note"><b>Operational Throughput</b> 85% of newly ingested signals reach treatment authorization or dismissal within 48 hours.</p>
+      </article>
+      <article class="role route reveal">
+        <span class="tag">Risk Governance settings</span>
+        <h3>How should risks be assigned within your organization?</h3>
+        <ul>
+          <li class="on">Risks are owned by department heads and assigned based on functional area.</li>
+          <li>Route to Designated Unit Risk &amp; Compliance Champions</li>
+          <li>Assigned to explicit job roles (e.g. CISO, Plant Manager, DPO) regardless of incumbent.</li>
+          <li>Directly assigned to named individuals with designated escalation backups.</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+<section class="sol-intro">
+  <div class="container ov-grid">
+    <div class="ov-card reveal" data-abbr="ERM">
+      <p class="eyebrow">Overview</p><h2>isorobot ERM at a glance</h2>
+      <p class="ov-lead">isorobot Enterprise Risk Management technology helps users in identifying and forecasting future risks and opportunities to make the right decision at the most crucial times.</p>
+      <a class="btn btn-primary" href="../contact.html?solution=erm">Talk to an expert</a>
+    </div>
+    <ol class="ov-list"><li class="reveal" style="--d:0ms"><span>01</span><p>isorobot Enterprise Risk Management tool helps you to create and add risk mitigation plans to your business and ensures that the user is notified whenever an incident occurs.</p></li><li class="reveal" style="--d:60ms"><span>02</span><p>By utilising industry best practices and checklists, isorobot helps to minimise internal incidents and better manage adverse incidents and consequences.</p></li><li class="reveal" style="--d:120ms"><span>03</span><p>This relieves unplanned stress and additional workload in an organisation, thus saving time and avoiding crippling business risks.</p></li></ol>
+  </div>
+</section>
+<section class="tint">
+  <div class="container">
+    <div class="section-head"><p class="eyebrow">Salient features</p><h2>What you get with isorobot ERM</h2></div>
+    <div class="feature-grid three"><article class="feature reveal"><div class="f-ico"><svg viewBox="0 0 24 24"><path d="M4 19V10M10 19V5M16 19v-7M22 19H2"/></svg></div><h3>Dashboard</h3><p>The color-coded data rich dashboard to power up your business understanding and to ease your business management.</p></article><article class="feature reveal"><div class="f-ico"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4M7 12l3-3 3 2 4-4"/></svg></div><h3>Workflow Engine</h3><p>Helps to utilize all departments and the relevant workforce to manage risk with a flawless workflow plan ensuring that the teams is well informed</p></article><article class="feature reveal"><div class="f-ico"><svg viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg></div><h3>Risk Register</h3><p>An integrated risk register helps you identify all pertinent risks thereby deducing a mitigation plan.</p></article><article class="feature reveal"><div class="f-ico"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.5-3.2 7.8-8 9-4.8-1.2-8-4.5-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></div><h3>Risk Matrix</h3><p>Helps a user to evaluate the risk based on its likelihood and impact</p></article><article class="feature reveal"><div class="f-ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/></svg></div><h3>Risk Heat Map</h3><p>Visualisation and identification of the severity of risks with its organised, well-defined images</p></article><article class="feature reveal"><div class="f-ico"><svg viewBox="0 0 24 24"><path d="M8 8l-4 4 4 4M16 8l4 4-4 4M13.5 5l-3 14"/></svg></div><h3>Reporting</h3><p>Automated and accurate reporting according to the KPIs and the data, feed into the system.</p></article></div>
+  </div>
+</section>
+<section class="frameworks">
+  <div class="container">
+    <div class="section-head"><p class="eyebrow"><span class="dot"></span> One platform. Every framework.</p><h2>Global standards. Local confidence.</h2>
+      <p class="sub">isorobot unifies every compliance dimension, local regulations, international standards and industry rules, without the complexity.</p></div>
+    <div class="fw-grid few"><article class="fw reveal"><h3>Enterprise Risk Management</h3><p>COSO ERM with real-time assessment, monitoring and mitigation.</p><ul><li>COSO ERM</li><li>Risk registers</li></ul></article><article class="fw reveal"><h3>ISO Standards Suite</h3><p>Complete support with automatic updates as frameworks evolve.</p><ul><li>9001</li><li>27001</li><li>22301</li><li>31000</li><li>42001</li><li>45001</li></ul></article><article class="fw reveal fw-live"><h3>Always Current</h3><p>Frameworks update automatically, you&#x27;re never caught off guard.</p><ul><li>Auto-updates</li></ul></article></div>
+  </div>
+</section>
+<section class="modules dark">
+  <div class="container">
+    <div class="section-head"><p class="eyebrow">Key modules</p><h2>Connected modules that work as one</h2></div>
+    <ul class="module-grid"><li class="reveal"><span>01</span>Organisation</li><li class="reveal"><span>02</span>Human Capital</li><li class="reveal"><span>03</span>Business Process Management</li><li class="reveal"><span>04</span>Compliance Management</li><li class="reveal"><span>05</span>Asset Management</li><li class="reveal"><span>06</span>Strategy Management</li><li class="reveal"><span>07</span>Risk Management</li><li class="reveal"><span>08</span>Information Security</li><li class="reveal"><span>09</span>Business Continuity</li><li class="reveal"><span>10</span>Incident Management</li><li class="reveal"><span>11</span>Management Review Meeting</li><li class="reveal"><span>12</span>Business Assessment</li><li class="reveal"><span>13</span>Knowledge Hub</li></ul>
+  </div>
+</section>
+<section class="faq">
+  <div class="container narrow">
+    <div class="section-head"><p class="eyebrow">FAQ</p><h2>Your ERM questions, answered</h2></div>
+    <div class="tabs" role="tablist"><button class="tab active" role="tab" aria-selected="true" data-tab="faq-0">General</button><button class="tab" role="tab" aria-selected="false" data-tab="faq-1">Features</button><button class="tab" role="tab" aria-selected="false" data-tab="faq-2">Implementation</button></div>
+    <div class="tab-pane" id="faq-0"><details open><summary>What is ERM?</summary><div class="prose"><p>Enterprise Risk Management (ERM) is the activity of risk identification,
+                                        assessment, and management.
+                                        It is a management
+                                        system and a process providing professional guidance to the organisation,
+                                        integrating risk
+                                        management into all areas of
+                                        an organisation&#x27;s business, delivered by senior management, and supported by
+                                        their leadership.</p></div></details><details><summary>What are the benefits of ERM?</summary><div class="prose"><p>ERM does not replace high-level strategy and planning, but it is a key component
+                                        of ensuring a
+                                        successful organisation.
+                                        ERM is now an integrated part of corporate decision making that ensures a
+                                        structured understanding
+                                        of the business
+                                        activity, volatility, and project opportunity/threat to support the
+                                        organisation&#x27;s objectives.</p></div></details><details><summary>What are the processes in ERM?</summary><div class="prose"><ul>
+                                            <li>Prepare an objective.</li>
+                                            <li>Determine the scope of risk activities.</li>
+                                            <li>Plan a systematic approach to risk identification, measurement, and
+                                                monitoring.</li>
+                                            <li>Forecast the potential impact of risk events and management strategies
+                                                on overall
+                                                organisational performance.</li>
+                                            <li>Analyze the effectiveness of risk strategies, programs and policies on
+                                                the organisation's
+                                                performance and position.</li>
+                                            <li>Monitor risks in accordance with reporting criteria, standards, and
+                                                policies.</li>
+                                            <li>Measure and communicate the level of risk in a value-added fashion by
+                                                applying.</li>
+
+
+
+
+
+
+                                        </ul></div></details><details><summary>Why ERM is essential for every business?</summary><div class="prose"><p>Risk Management was traditionally studied with a focus on Financial Risk or
+                                        Insurance Risk. While
+                                        both those areas of
+                                        risk are important, ERM&#x27;s global qualifications cover Enterprise Risk Management
+                                        and ERM is a much
+                                        broader concept since
+                                        it covers risks across the entity in all departments and all sectors, including
+                                        supply chain,
+                                        operations, human
+                                        resources, marketing, branding &amp; reputation, research &amp; development, treasury,
+                                        sales and much more.
+                                        Additionally,
+                                        financial risk management is a more quantitative subject, whereas ERM is more
+                                        qualitative.</p></div></details></div><div class="tab-pane" id="faq-1" hidden><details open><summary>What is risk management feature in isorobot ERM?</summary><div class="prose"><p>With the risk management feature, all organisations can efficiently manage
+                                        risks, regardless of
+                                        their level or impact.
+                                        Our highly intelligent system can understand and map risk contexts efficiently.
+                                        The impact analysis,
+                                        KRIs, and inherent
+                                        risk analysis, give an edge in risk management and its mitigation. Residual Risk
+                                        Analysis capability
+                                        enables notifying
+                                        and mitigating every single identified or tagged risk. Users can also keep track
+                                        of their progress
+                                        by using the
+                                        easy-to-use Risk Journey and Risk Treatments with Follow-ups feature.</p></div></details><details><summary>How does Risk register in isorobot ERM help?</summary><div class="prose"><p>The Risk Register in isorobot helps in gaining control over every single risk
+                                        that has a proper
+                                        budget plan, impact
+                                        analysis, and assessment. With our Risk &amp; Opportunity Register and Corporate
+                                        Risk Register, it is
+                                        easy to identify,
+                                        analyse, and manage risks across all departments that affect the functioning of
+                                        an organisation.</p></div></details><details><summary>How does the Risk Heat Map in isorobot ERM help in risk management?</summary><div class="prose"><p>Heat map feature helps in visualisation and identification of the severity of
+                                        risks with its
+                                        organised, well-defined
+                                        images. Integrating risk management across the enterprise and embedding it into
+                                        all operations is
+                                        made easier with
+                                        isorobot.</p></div></details></div><div class="tab-pane" id="faq-2" hidden><details open><summary>What are the isorobot implementation models?</summary><div class="prose"><p>isorobot is build flexible so that any organisation can make use of it. We offer
+                                        two types of
+                                        implementation models:
+                                        On-premises and Cloud-based.</p></div></details><details><summary>Is it possible to integrate any third-party tools or software with isorobot?</summary><div class="prose"><p>Yes. We do have a resolute team to help you with any integration-related
+                                        assistance. We only offer
+                                        third-party
+                                        integration for direct purchase, not the purchase through the websites. Website
+                                        purchase offers
+                                        standard version of
+                                        isorobot with limited customization options.</p></div></details><details><summary>Is it possible to implement isorobot without paid consultations?</summary><div class="prose"><p>Yes, of course, the approach is designed to address the enterprise challenges at
+                                        all aspects of
+                                        business. This is
+                                        regardless of the size of the organisation. This also has the consulting and
+                                        organisational best
+                                        practices followed by
+                                        international frameworks, standards, guidelines, and legal and regulatory
+                                        requirements. Following
+                                        the basic templates
+                                        within isorobot will help you do the deployment faster.</p></div></details></div>
+  </div>
+</section>
+<section class="tint">
+  <div class="container">
+    <div class="section-head"><p class="eyebrow">More solutions</p><h2>Explore the rest of the platform</h2></div>
+    <div class="solution-grid"><a class="solution reveal" href="../solutions/grc.html"><abbr>GRC</abbr><span>Governance, Risk and Compliance</span><i>Explore →</i></a><a class="solution reveal" href="../solutions/iam.html"><abbr>IAM</abbr><span>Internal Audit Manager</span><i>Explore →</i></a><a class="solution reveal" href="../solutions/csm.html"><abbr>CSM</abbr><span>Cyber Security Management</span><i>Explore →</i></a><a class="solution reveal" href="../solutions/qms.html"><abbr>QMS</abbr><span>Quality Management System</span><i>Explore →</i></a><a class="solution reveal" href="../solutions/hs-esg.html"><abbr>HS &amp; ESG</abbr><span>Health, Safety &amp; Environmental, Social and Governance</span><i>Explore →</i></a><a class="solution reveal" href="../solutions/bcm.html"><abbr>BCM</abbr><span>Business Continuity Management</span><i>Explore →</i></a><a class="solution reveal" href="../solutions/dms.html"><abbr>DMS</abbr><span>Document Management System</span><i>Explore →</i></a><a class="solution reveal" href="../solutions/baa.html"><abbr>BAA</abbr><span>Business Assessments &amp; Awards</span><i>Explore →</i></a><a class="solution reveal" href="../solutions/ems.html"><abbr>EMS</abbr><span>Enterprise Management System</span><i>Explore →</i></a></div>
+  </div>
+</section>
+<section class="cta">
+  <div class="container cta-inner">
+    <h2>Turn your challenges into opportunities</h2>
+    <div class="hero-actions">
+      <a class="btn btn-white" href="../contact.html">Talk to an expert now</a>
+      <a class="btn btn-ghost" href="../solutions.html">Explore solutions</a>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="site-footer dark">
+  <div class="container footer-grid">
+    <div>
+      <img src="../assets/images/footer-logo.svg" alt="isorobot" width="150" height="35">
+      <p>We are a leading business solutions provider that enables business automation in operations to derive business goals with top compliance, governance, and control over the business.</p>
+      <p class="addr">71-75 Shelton St, London WC2H 9JQ, United Kingdom</p>
+    </div>
+    <div>
+      <h4>Company</h4>
+      <a href="../about.html">About us</a>
+      <a href="../contact.html">Contact us</a>
+      <a href="../blog.html">Blog</a>
+      <a href="../webinars.html">Webinars</a>
+      <a href="../testimonials.html">Testimonials</a>
+      <a href="https://www.linkedin.com/groups/9203578/">isorobot Community</a>
+      <a href="https://isorobot.io/privacy-policy">Privacy policy</a>
+    </div>
+    <div>
+      <h4>Solutions</h4>
+      <div class="footer-solutions"><a href="../solutions/grc.html">Governance, Risk and Compliance</a><a href="../solutions/erm.html">Enterprise Risk Management</a><a href="../solutions/iam.html">Internal Audit Manager</a><a href="../solutions/csm.html">Cyber Security Management</a><a href="../solutions/qms.html">Quality Management System</a><a href="../solutions/hs-esg.html">Health, Safety &amp; Environmental, Social and Governance</a><a href="../solutions/bcm.html">Business Continuity Management</a><a href="../solutions/dms.html">Document Management System</a><a href="../solutions/baa.html">Business Assessments &amp; Awards</a><a href="../solutions/ems.html">Enterprise Management System</a></div>
+    </div>
+    <div>
+      <h4>Follow</h4>
+      <a href="https://www.linkedin.com/company/isorobot/">LinkedIn</a>
+      <a href="https://www.youtube.com/channel/UCUb8RiSTMo41HQ4qqu-ftHg">YouTube</a>
+      <a href="https://twitter.com/isorobot_io">X / Twitter</a>
+      <a href="https://www.facebook.com/isorobot.io">Facebook</a>
+      <a href="https://www.instagram.com/isorobot.io/">Instagram</a>
+    </div>
+  </div>
+  <div class="container footer-base">isorobot © <span id="year"></span>. All rights reserved.</div>
+</footer>
+<div class="modal" id="videoModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+  <div class="modal-backdrop" data-close></div>
+  <div class="modal-box">
+    <div class="modal-head"><h3 id="modalTitle"></h3><button class="modal-close" data-close aria-label="Close video">×</button></div>
+    <div class="modal-frame" id="modalFrame"></div>
+  </div>
+</div>
+<script src="../js/main.js"></script>
+</body>
+</html>

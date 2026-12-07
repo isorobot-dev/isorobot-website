@@ -1,0 +1,6 @@
+# scraped copies of the old live site, only used while building
+build/cache/
+# local tool settings
+.claude/
+# 202 MB: over GitHub's 100 MB file limit, needs compressing first
+assets/videos/home.mp4
